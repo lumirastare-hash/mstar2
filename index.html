@@ -1955,15 +1955,6 @@
         "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
       }[m]));
     }
-
-    function saveLocalData() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.data));
-      } catch (err) {
-        showToast("تعذر الحفظ المحلي بسبب حجم البيانات، قلل عدد أو حجم الصور", "warn");
-      }
-    }
-
     function loadLocalData() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
